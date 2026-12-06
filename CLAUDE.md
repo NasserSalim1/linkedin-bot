@@ -89,7 +89,7 @@ Na dúvida sobre em qual semana estamos, olhe os rascunhos recentes em `drafts/`
 - **A identidade visual oficial está na skill [`identidade-visual`](.claude/skills/identidade-visual/SKILL.md)**: paleta amarelo + ciano em fundo claro, fontes, assinatura, formatos aprovados, densidade e animação. Todo visual segue essa skill.
 - Os posts podem levar imagem (PNG 1080x1350), animação (GIF ou MP4) ou carrossel em PDF.
 - A foto do rodapé vai ficar em `assets/foto.jpg`, mas o Nasser ainda vai trocá-la: até lá, o rodapé leva só o nome e o @. Perfil: https://www.linkedin.com/in/nassersalim/ (no rodapé, use `in/nassersalim`).
-- As imagens `.jpg` e `.gif` na raiz do projeto são referências de outros criadores. Servem de inspiração de formato e nunca devem ser copiadas (nem layout, nem texto, nem marca, nem nome).
+- As imagens em `referencias/` são posts de outros criadores (a pasta não é versionada). Servem de inspiração de formato e nunca devem ser copiadas (nem layout, nem texto, nem marca, nem nome).
 
 ## Fluxo do bot
 

@@ -19,4 +19,5 @@ CLAUDE.md                        contexto, estratégia e regras do projeto
 assets/logos/                    logos oficiais das ferramentas
 ideas/  drafts/                  ideias e rascunhos (texto + visual)
 scripts/preview_feed.py          prévia local do feed
+referencias/                     posts de outros criadores (local, fora do git)
 ```

@@ -1,0 +1,51 @@
+/* Identidade visual: tokens para artes de 1080x1350 */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg: #F5F6F3;       /* fundo */
+  --ink: #26282E;      /* texto, contornos, sombras */
+  --muted: #64676D;    /* subtítulos, legendas */
+  --line: #E0E3E1;     /* grades e divisórias */
+  --yellow: #FFE14D;   /* destaque principal (1 por arte) */
+  --cyan: #25B5E8;     /* secundária */
+  --tool: var(--cyan); /* cor da ferramenta: troque por post (Databricks #FF3621, Airflow #017CEE, Snowflake #29B5E8) */
+  --concrete: #D6DBDB; /* neutro, "antes" */
+  --box: #FFFFFF;      /* interior das caixas */
+  --bad: #D64545;      /* só diff e erro */
+  --good: #1E8A5A;     /* só diff e acerto */
+
+  --font-title: 'Space Grotesk', 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --stroke: 3px;
+  --shadow: 6px 6px 0 var(--ink);
+  --radius: 14px;
+  --pad: 64px;
+}
+
+.art {
+  width: 1080px; height: 1350px; box-sizing: border-box;
+  padding: var(--pad); background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); display: flex; flex-direction: column;
+}
+.tag {
+  align-self: flex-start; font-family: var(--font-mono); font-size: 24px;
+  letter-spacing: .06em; border: var(--stroke) solid var(--ink);
+  border-radius: 8px; padding: 4px 14px; text-transform: uppercase;
+}
+.tag.news { background: var(--yellow); }
+.header { display: flex; align-items: center; }
+.header .tool-logo { margin-left: auto; height: 48px; width: auto; }
+.title { font-family: var(--font-title); font-weight: 500; font-size: 60px; line-height: 1.12; margin: 28px 0 12px; }
+.hl { background: var(--yellow); padding: 0 10px; border-radius: 4px; }
+.subtitle { font-size: 28px; color: var(--muted); }
+.box { background: var(--box); border: var(--stroke) solid var(--ink); border-radius: var(--radius); box-shadow: var(--shadow); }
+.footer {
+  margin-top: auto; display: flex; align-items: center; gap: 16px;
+  border-top: var(--stroke) solid var(--ink); padding-top: 24px;
+  font-size: 26px; color: var(--muted);
+}
+.footer .photo { width: 56px; height: 56px; border-radius: 50%; border: var(--stroke) solid var(--ink); object-fit: cover; }
+.footer .name { color: var(--ink); font-weight: 500; }
+.footer .handle { margin-left: auto; }

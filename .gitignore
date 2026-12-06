@@ -13,3 +13,6 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Imagens de referência de outros criadores (só inspiração, não versionar)
+referencias/

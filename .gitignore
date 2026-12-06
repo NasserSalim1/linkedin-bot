@@ -1,0 +1,15 @@
+# Prévia gerada localmente (python scripts/preview_feed.py)
+drafts/preview.html
+
+# Configurações locais do Claude Code
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
